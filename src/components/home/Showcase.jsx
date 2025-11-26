@@ -4,7 +4,7 @@ import Hero from "../../assets/img/hero.png"
 const Showcase = () => {
   return (
     <div>
-        <section className='my-10'>
+        <section className='my-10 sm:mt-30 mt-20'>
             <div className="mycontainer">
                 <div className="parent flex items-center justify-between">
                     <div className="left flex flex-col justify-between sm:gap-16 gap-6">

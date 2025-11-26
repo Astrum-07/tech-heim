@@ -7,7 +7,7 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="">
+    <header className="fixed w-full z-50 top-0 bg-white shadow-[0_8px_20px_rgba(59,130,246,0.5)]">
         <div className="mycontainer">
           <div className="navbar flex items-center gap-3 justify-between py-3">
 
@@ -16,7 +16,7 @@ const Header = () => {
                 className="text-2xl text-gray-700 sm:hidden block cursor-pointer hover:text-blue-500 transition-[1s] "
                 onClick={() => setIsMenuOpen(true)}
             >
-                <i class="fa-solid fa-bars-staggered"></i>
+                <i className="fa-solid fa-bars-staggered"></i>
             </nav>
 
 
@@ -87,11 +87,11 @@ const Header = () => {
             <nav className="flex items-center gap-7">
               <div className="flex items-center gap-2 text-xl   ">
                 <span className="hover:text-blue-500 transition-[1s] cursor-pointer sm:block hidden">
-                  <i class="fa-solid fa-magnifying-glass"></i>
+                  <i className="fa-solid fa-magnifying-glass"></i>
                 </span>
-                <span className="hover:text-blue-500 transition-[1s] cursor-pointer sm:hidden block"><i class="fa-regular fa-user"></i></span>
+                <span className="hover:text-blue-500 transition-[1s] cursor-pointer sm:hidden block"><i className="fa-regular fa-user"></i></span>
                 <span className="hover:text-blue-500 transition-[1s] cursor-pointer">
-                  <i class="fa-solid fa-basket-shopping"></i>
+                  <i className="fa-solid fa-basket-shopping"></i>
                 </span>
               </div>
 
@@ -101,6 +101,16 @@ const Header = () => {
             </nav>
           </div>
         </div>
+
+        <Link
+                            to={"#"}
+                            onClick={() =>
+                              window.scrollTo({ top: 0, behavior: "smooth" })
+                            }
+                            className="fixed sm:bottom-20 bottom-10 sm:right-30 right-5 w-12 h-12 text-xl p-3 rounded-[48px] bg-blue-300 hover:text-white hover:bg-blue-500 transition-[1s] cursor-pointer"
+                          >
+                            <i class="fa-solid fa-angle-up"></i>
+                          </Link>
         <hr className="text-blue-500" />
 
 

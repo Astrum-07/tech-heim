@@ -6,7 +6,7 @@ import { Link } from "react-router-dom";
 
 const Blog = () => {
   return (
-    <div className="my-10">
+    <div className="my-10 sm:mt-32 mt-20">
       <section>
         <div className="mycontainer">
           <div className="top flex justify-between items-center gap-3 my-2">

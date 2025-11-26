@@ -140,15 +140,7 @@ const Footer = () => {
                   >
                     <i class="fa-regular fa-message"></i>
                   </Link>
-                  <Link
-                    to={"#"}
-                    onClick={() =>
-                      window.scrollTo({ top: 0, behavior: "smooth" })
-                    }
-                    className=" w-12 h-12 text-xl p-3 rounded-[48px] bg-blue-300 hover:text-white hover:bg-blue-500 transition-[1s] cursor-pointer"
-                  >
-                    <i class="fa-solid fa-angle-up"></i>
-                  </Link>
+                  
                 </div>
               </div>
             </div>
@@ -173,7 +165,7 @@ const Footer = () => {
         <div className="mycontainer">
             <div className="flex items-center gap-2 sm:justify-between justify-center py-3">
                 <div className="l">
-                       <p className="text-white text-md"> Made by: <Link className="hover:text-blue-500 transition-[1s] cursor-pointer" to={""}> alem_42</Link></p>
+                       <p className="text-white text-md"> Made by: <Link className="hover:text-blue-500 transition-[1s] cursor-pointer" to={"https://t.me/alem_42"} target="_blank"> alem_42</Link></p>
                 </div>
 
                 <ul className="sm:flex hidden items-center gap-4">

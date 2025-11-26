@@ -6,6 +6,11 @@ import Products from './pages/Products'
 import Blog from './pages/blog'
 import Faq from './pages/faq'
 import Contact from './pages/contact'
+import Tovardetail from './components/home/Tovardetail'
+import Category from './pages/category'
+import Detail from './pages/detail'
+
+
 
 
 const App = () => {
@@ -21,6 +26,11 @@ const App = () => {
         <Route path='/blog' element={<Blog/>}/>
         <Route path='/faq' element={<Faq/>}/>
         <Route path='/contact' element={<Contact/>}/>
+        <Route path='/category/:slug' element={<Category/>}/>
+        <Route path='/product/:id' element={<Detail/>}/>
+
+
+
 
 
         </Route>
